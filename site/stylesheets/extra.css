@@ -452,3 +452,28 @@ table.program-table .tbd {
     padding-top: 0;
   }
 }
+
+
+/* 講演スライドへのリンク（program.md） */
+table.program-table .slides-link {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 0 8px;
+  font-size: 12px;
+  line-height: 1.8;
+  border: 1px solid #13294b;
+  border-radius: 3px;
+  color: #13294b;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+
+table.program-table .slides-link::before {
+  content: "\1F4C4\00A0";  /* 📄 */
+}
+
+table.program-table .slides-link:hover {
+  background: #13294b;
+  color: #fff;
+  text-decoration: none;
+}
