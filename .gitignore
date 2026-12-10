@@ -1,0 +1,8 @@
+# mkdocs build の出力（公開は mkdocs gh-deploy で gh-pages ブランチへ）
+site/
+.DS_Store
+__pycache__/
+# Office が開いている間に作るロックファイル
+~$*
+# 講演者から受け取った元ファイル（Keynote / PowerPoint など）。公開しない
+/slides_src/
