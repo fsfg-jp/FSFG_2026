@@ -477,3 +477,52 @@ table.program-table .slides-link:hover {
   color: #fff;
   text-decoration: none;
 }
+
+
+/* ==========================
+  写真ページ（photos.md）
+  =========================*/
+.photo-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.photo-caption {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.photo-grid figure {
+  margin: 0;
+}
+
+.photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.photo-hero a:hover img,
+.photo-grid a:hover img {
+  opacity: 0.85;
+}
+
+.photo-grid figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #666;
+}
